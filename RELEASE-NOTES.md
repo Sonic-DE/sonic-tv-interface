@@ -18,10 +18,9 @@ SonicDE's big-screen interface for TVs, designed to be used from the sofa with a
 
 ## 6.8.0 (2026-10-20)
 
-- Behind the scenes: developer tooling support, code style clean-ups, updated to build against SonicDE 6.8.0 and a version number update.
+- Behind the scenes: developer tooling support and code style clean-ups.
 
 ## 6.7.5 (2026-09-12)
 
 - The TV interface now runs on SonicDE's X11 desktop in place of Wayland.
 - Fewer legacy compatibility packages are needed: the old Plasma and Qt 5 support libraries are no longer required.
-- Behind the scenes: version number update.

@@ -2,7 +2,7 @@
 
 SonicDE's big-screen interface for TVs, designed to be used from the sofa with a remote or game controller.
 
-## Unreleased
+## 6.8.4 (2026-12-29)
 
 - The TV session shows its home screen again, where it only showed a black screen.
 - The TV session has its own look, Silver Light - TV or Silver Dark - TV, kept apart from your desktop's theme, so neither changes the other. The first time, it matches your desktop's light or dark colours, and the new Dark Mode switch in Settings changes it at any time.
